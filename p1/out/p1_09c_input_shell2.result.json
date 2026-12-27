@@ -1,0 +1,40 @@
+{
+  "test": "p1_09c_input_shell2",
+  "time": "2026-12-27T03:01:57.861Z",
+  "stateBefore": {
+    "pkg": "com.android.documentsui",
+    "act": "com.android.documentsui.files.FilesActivity"
+  },
+  "info0": [
+    {
+      "cls": "android.widget.AutoCompleteTextView",
+      "text": "via_node",
+      "focused": true
+    }
+  ],
+  "shellInputText": {
+    "ret": "undefined",
+    "ms": 308
+  },
+  "afterInput": [
+    {
+      "cls": "android.widget.AutoCompleteTextView",
+      "text": "via_nodeSH_abc123",
+      "focused": true
+    }
+  ],
+  "stateAfter": {
+    "pkg": "com.android.documentsui",
+    "act": "com.android.documentsui.files.FilesActivity"
+  },
+  "clear": {
+    "ret": true
+  },
+  "afterClear": [
+    {
+      "cls": "android.widget.AutoCompleteTextView",
+      "text": "搜索…",
+      "focused": true
+    }
+  ]
+}

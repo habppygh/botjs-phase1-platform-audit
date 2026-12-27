@@ -1,0 +1,34 @@
+{
+  "test": "p1_10b_events",
+  "time": "2026-12-27T03:02:42.575Z",
+  "before": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.homepage.SettingsHomepageActivity"
+  },
+  "neg": {
+    "value": "null",
+    "ms": 318
+  },
+  "pos": {
+    "homeRet": true,
+    "resolved": true,
+    "ms": 231,
+    "type": "object",
+    "getEventType_type": "function",
+    "string": "EventType: TYPE_WINDOW_STATE_CHANGED; EventTime: 87433143; PackageName: app.lawnchair; MovementGranularity: 0; Action: 0; ContentChangeTypes: []; WindowChangeTypes: [] [ ClassName: app.lawnchair.LawnchairLauncher; Text: [主屏幕：第1屏，共1屏]; Conte"
+  },
+  "afterEvent": {
+    "pkg": "app.lawnchair",
+    "act": "app.lawnchair.LawnchairLauncher"
+  },
+  "pos2": {
+    "openQuickSettingsRet": true,
+    "resolved": true,
+    "ms": 182,
+    "string": "EventType: TYPE_WINDOW_CONTENT_CHANGED; EventTime: 87434069; PackageName: com.android.systemui; MovementGranularity: 0; Action: 0; ContentChangeTypes: []; Windo"
+  },
+  "final": {
+    "pkg": "app.lawnchair",
+    "act": "app.lawnchair.LawnchairLauncher"
+  }
+}

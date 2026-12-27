@@ -1,0 +1,31 @@
+{
+  "test": "p1_11d_keyguard_root",
+  "time": "2026-12-27T03:04:01.276Z",
+  "pkgBefore": "app.lawnchair",
+  "before": {
+    "code": 0,
+    "out": "mWakefulness=Awake mCurrentFocus=Window{149e905 u0 app.lawnchair/app.lawnchair.LawnchairLauncher} mShowingDream=false mDreamingLockscreen=false"
+  },
+  "lockRet": true,
+  "afterLock": {
+    "code": 0,
+    "out": "mWakefulness=Awake mCurrentFocus=Window{149e905 u0 app.lawnchair/app.lawnchair.LawnchairLauncher} mShowingDream=false mDreamingLockscreen=false"
+  },
+  "pkgAfterLock": "app.lawnchair",
+  "wake": {
+    "code": 0
+  },
+  "afterWake": {
+    "code": 0,
+    "out": "mWakefulness=Awake mCurrentFocus=Window{149e905 u0 app.lawnchair/app.lawnchair.LawnchairLauncher} mShowingDream=false mDreamingLockscreen=false"
+  },
+  "swipe": {
+    "code": 0
+  },
+  "afterSwipe": {
+    "code": 0,
+    "out": "mWakefulness=Awake mCurrentFocus=Window{149e905 u0 app.lawnchair/app.lawnchair.LawnchairLauncher} mShowingDream=false mDreamingLockscreen=false"
+  },
+  "pkgAfter": "app.lawnchair",
+  "actAfter": "app.lawnchair.LawnchairLauncher"
+}

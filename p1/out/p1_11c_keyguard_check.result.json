@@ -1,0 +1,32 @@
+{
+  "test": "p1_11c_keyguard_check",
+  "time": "2026-12-27T03:03:35.667Z",
+  "pkgBefore": "app.lawnchair",
+  "before": {
+    "code": 0,
+    "out": ""
+  },
+  "lockRet": true,
+  "afterLock": {
+    "code": 0,
+    "out": ""
+  },
+  "pkgAfterLock": "app.lawnchair",
+  "actAfterLock": "app.lawnchair.LawnchairLauncher",
+  "wake": {
+    "code": 255
+  },
+  "afterWake": {
+    "code": 0,
+    "out": ""
+  },
+  "swipe": {
+    "code": 255
+  },
+  "afterSwipe": {
+    "code": 0,
+    "out": ""
+  },
+  "pkgAfter": "app.lawnchair",
+  "actAfter": "app.lawnchair.LawnchairLauncher"
+}

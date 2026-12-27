@@ -1,0 +1,32 @@
+{
+  "test": "p1_11_lock_screen",
+  "time": "2026-12-27T03:02:53.416Z",
+  "before": {
+    "pkg": "app.lawnchair",
+    "act": "app.lawnchair.LawnchairLauncher",
+    "power": ""
+  },
+  "lockScreen": {
+    "ret": true,
+    "ms": 4
+  },
+  "afterLock": {
+    "pkg": "app.lawnchair",
+    "act": "app.lawnchair.LawnchairLauncher",
+    "power": ""
+  },
+  "afterWake": {
+    "power": "",
+    "ms": 767
+  },
+  "afterSwipe": {
+    "pkg": "app.lawnchair",
+    "act": "app.lawnchair.LawnchairLauncher",
+    "power": ""
+  },
+  "final": {
+    "pkg": "app.lawnchair",
+    "act": "app.lawnchair.LawnchairLauncher",
+    "power": ""
+  }
+}

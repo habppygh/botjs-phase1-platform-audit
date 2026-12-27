@@ -1,0 +1,108 @@
+{
+  "test": "p1_12_module_probe",
+  "time": "2026-12-27T03:04:16.517Z",
+  "floating_exports": {
+    "keys": [
+      "FLAG_DIM_BEHIND",
+      "FLAG_NOT_FOCUSABLE",
+      "FLAG_NOT_TOUCHABLE",
+      "FLAG_KEEP_SCREEN_ON",
+      "FLAG_LAYOUT_IN_SCREEN",
+      "FLAG_LAYOUT_NO_LIMITS",
+      "FLAG_FULLSCREEN",
+      "FLAG_SECURE",
+      "FLAG_WATCH_OUTSIDE_TOUCH",
+      "createWindow",
+      "canDrawOverlays",
+      "manageDrawOverlays"
+    ],
+    "canDrawOverlaysType": "function",
+    "createWindowType": "function"
+  },
+  "floating_canDrawOverlays": true,
+  "floating_createWindow": {
+    "created": true,
+    "keys": [
+      "_events",
+      "_eventsCount",
+      "_maxListeners",
+      "state",
+      "onExitListener",
+      "window",
+      "windowBridge"
+    ],
+    "state": 0
+  },
+  "settings_values": {
+    "stableMode": false,
+    "enableAccessibilityServiceByRoot": false,
+    "stopAllOnVolumeUp": false,
+    "noConsoleOnLaunch": false,
+    "foregroundService": true
+  },
+  "ui_module": {
+    "keys": [
+      "MATCH_PARENT",
+      "WRAP_CONTENT",
+      "Activity",
+      "setMainActivity",
+      "activityLifecycle",
+      "startActivity",
+      "Widget",
+      "R",
+      "inflateXml",
+      "defaultThemeContext",
+      "__initializeWebView",
+      "isUiThread",
+      "loadAndroidResources",
+      "imageLoader"
+    ],
+    "ActivityType": "function",
+    "setMainActivityType": "function"
+  },
+  "opencv_plain": {
+    "err": "Cannot find module 'opencv'\nRequire stack:\n- /storage/emulated/0/botjs/mcp/p1/scripts/p1_12_module_probe.node.js"
+  },
+  "opencv_autojs": {
+    "keys": [
+      "isCustomMatAllocatorEnabled",
+      "dangerousEnableCustomMatAllocator",
+      "dangerousDisableCustomMatAllocator",
+      "getMemMetrics",
+      "version",
+      "modules",
+      "CV_8U",
+      "CV_8S",
+      "CV_16U",
+      "CV_16S",
+      "CV_32S",
+      "CV_32F",
+      "CV_64F",
+      "CV_8UC1",
+      "CV_8UC2",
+      "CV_8UC3",
+      "CV_8UC4",
+      "CV_8SC1",
+      "CV_8SC2",
+      "CV_8SC3"
+    ],
+    "count": 778
+  },
+  "color_build": {
+    "parse": {
+      "type": "Color",
+      "value": -65536
+    },
+    "fromRGB": {
+      "type": "Color",
+      "value": -65536
+    },
+    "toColorInt": {
+      "_value": -65536
+    }
+  },
+  "fs_promises": {
+    "readBack": "promise-write-ok",
+    "deleted": true
+  }
+}

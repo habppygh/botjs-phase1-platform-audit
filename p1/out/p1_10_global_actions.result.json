@@ -1,0 +1,235 @@
+{
+  "test": "p1_10_global_actions",
+  "time": "2026-12-27T03:02:10.171Z",
+  "actions": [
+    {
+      "name": "toggleRecents",
+      "ret": true,
+      "ms": 6,
+      "after": {
+        "pkg": null,
+        "act": "app.lawnchair.LawnchairLauncher",
+        "texts": []
+      },
+      "afterBack": {
+        "pkg": "com.android.documentsui",
+        "act": "com.android.documentsui.files.FilesActivity",
+        "texts": []
+      }
+    },
+    {
+      "name": "openNotifications",
+      "ret": true,
+      "ms": 1,
+      "after": {
+        "pkg": "com.android.systemui",
+        "act": "com.android.documentsui.files.FilesActivity",
+        "texts": [
+          "11:02",
+          "12月27日周日",
+          "85%",
+          "互联网",
+          "Cisco_7aefcc117d7b",
+          "飞行模式",
+          "已关闭",
+          "屏幕投射"
+        ]
+      },
+      "afterBack": {
+        "pkg": "com.android.documentsui",
+        "act": "com.android.documentsui.files.FilesActivity",
+        "texts": [
+          "MuMu 共享文件夹",
+          "MuMu 共享文件夹 上的文件",
+          "MuMu 共享文件夹",
+          "Camera",
+          "Download",
+          "Movies"
+        ]
+      }
+    },
+    {
+      "name": "openQuickSettings",
+      "ret": true,
+      "ms": 4,
+      "after": {
+        "pkg": "com.android.systemui",
+        "act": "com.android.documentsui.files.FilesActivity",
+        "texts": [
+          "互联网",
+          "Cisco_7aefcc117d7b",
+          "飞行模式",
+          "已关闭",
+          "屏幕投射",
+          "Bot.js",
+          "11:02",
+          "85%"
+        ]
+      },
+      "afterBack": {
+        "pkg": "com.android.documentsui",
+        "act": "com.android.documentsui.files.FilesActivity",
+        "texts": [
+          "MuMu 共享文件夹",
+          "MuMu 共享文件夹 上的文件",
+          "MuMu 共享文件夹",
+          "Camera",
+          "Download",
+          "Movies"
+        ]
+      }
+    },
+    {
+      "name": "showLauncherAllApps",
+      "ret": true,
+      "ms": 15,
+      "after": {
+        "pkg": "app.lawnchair",
+        "act": "app.lawnchair.LawnchairLauncher",
+        "texts": [
+          "游戏中心",
+          "TapTap",
+          "AutoJs6",
+          "3-Color Pick...",
+          "  3-Shell Term...",
+          "每天数独",
+          "3-Probe Debu...",
+          "Via"
+        ]
+      },
+      "afterBack": {
+        "pkg": "app.lawnchair",
+        "act": "app.lawnchair.LawnchairLauncher",
+        "texts": [
+          "游戏中心",
+          "TapTap",
+          "AutoJs6",
+          "3-Color Pick...",
+          "  3-Shell Term...",
+          "每天数独",
+          "3-Probe Debu...",
+          "Via"
+        ]
+      }
+    },
+    {
+      "name": "togglePowerDialog",
+      "ret": true,
+      "ms": 2,
+      "after": {
+        "pkg": "com.android.systemui",
+        "act": "app.lawnchair.LawnchairLauncher",
+        "texts": [
+          "紧急呼救",
+          "关机",
+          "重启"
+        ]
+      },
+      "afterBack": {
+        "pkg": "app.lawnchair",
+        "act": "app.lawnchair.LawnchairLauncher",
+        "texts": [
+          "游戏中心",
+          "TapTap",
+          "AutoJs6",
+          "3-Color Pick...",
+          "  3-Shell Term...",
+          "每天数独",
+          "3-Probe Debu...",
+          "Via"
+        ]
+      }
+    },
+    {
+      "name": "toggleSplitScreen",
+      "ret": false,
+      "ms": 2,
+      "after": {
+        "pkg": "app.lawnchair",
+        "act": "app.lawnchair.LawnchairLauncher",
+        "texts": [
+          "游戏中心",
+          "TapTap",
+          "AutoJs6",
+          "3-Color Pick...",
+          "  3-Shell Term...",
+          "每天数独",
+          "3-Probe Debu...",
+          "Via"
+        ]
+      },
+      "afterBack": {
+        "pkg": "app.lawnchair",
+        "act": "app.lawnchair.LawnchairLauncher",
+        "texts": [
+          "游戏中心",
+          "TapTap",
+          "AutoJs6",
+          "3-Color Pick...",
+          "  3-Shell Term...",
+          "每天数独",
+          "3-Probe Debu...",
+          "Via"
+        ]
+      }
+    }
+  ],
+  "before": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.homepage.SettingsHomepageActivity",
+    "texts": [
+      "网络和互联网",
+      "移动网络、WLAN、热点",
+      "应用",
+      "最近使用的应用、默认应用",
+      "通知",
+      "通知历史记录、对话",
+      "存储",
+      "已使用 10% - 还剩 123 GB"
+    ]
+  },
+  "misc": {
+    "sendKeyCodeHeadsethook": {
+      "ret": true,
+      "ms": 11
+    },
+    "triggerAccessibilityButton": {
+      "ret": false,
+      "ms": 1
+    },
+    "triggerAccessibilityShortcut": {
+      "ret": true,
+      "ms": 1
+    },
+    "after": {
+      "pkg": "app.lawnchair",
+      "act": "app.lawnchair.LawnchairLauncher",
+      "texts": [
+        "游戏中心",
+        "TapTap",
+        "AutoJs6",
+        "3-Color Pick...",
+        "  3-Shell Term...",
+        "每天数独",
+        "3-Probe Debu...",
+        "Via"
+      ]
+    }
+  },
+  "nextEventOrNull_timeout_err": "unknown event type 'undefined', must be one of announcement,assist_reading_context,gesture_detection_end,gesture_detection_start,notification_state_changed,touch_exploration_gesture_end,touch_exploration_gesture_start,touch_interaction_end,touch_interaction_start,view_accessibility_focused,view_accessibility_focus_cleared,view_clicked,view_context_clicked,view_focused,view_hover_enter,view_hover_exit,view_long_clicked,view_scrolled,view_selected,view_text_changed,view_text_selection_changed,view_text_traversed_at_movement_granularity,windows_changed,window_content_changed,window_state_changed",
+  "nextEvent_positive_err": "unknown event type 'undefined', must be one of announcement,assist_reading_context,gesture_detection_end,gesture_detection_start,notification_state_changed,touch_exploration_gesture_end,touch_exploration_gesture_start,touch_interaction_end,touch_interaction_start,view_accessibility_focused,view_accessibility_focus_cleared,view_clicked,view_context_clicked,view_focused,view_hover_enter,view_hover_exit,view_long_clicked,view_scrolled,view_selected,view_text_changed,view_text_selection_changed,view_text_traversed_at_movement_granularity,windows_changed,window_content_changed,window_state_changed",
+  "final": {
+    "pkg": "app.lawnchair",
+    "act": "app.lawnchair.LawnchairLauncher",
+    "texts": [
+      "游戏中心",
+      "TapTap",
+      "AutoJs6",
+      "3-Color Pick...",
+      "  3-Shell Term...",
+      "每天数独",
+      "3-Probe Debu...",
+      "Via"
+    ]
+  }
+}

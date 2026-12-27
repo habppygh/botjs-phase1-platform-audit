@@ -1,0 +1,86 @@
+{
+  "test": "p1_09_input",
+  "time": "2026-12-27T02:58:51.283Z",
+  "steps": [],
+  "stateBefore": {
+    "pkg": "com.android.documentsui",
+    "act": "com.android.documentsui.files.FilesActivity"
+  },
+  "infoBefore": {
+    "editableCount": 1,
+    "editableClasses": [
+      "android.widget.AutoCompleteTextView"
+    ],
+    "acCount": 1,
+    "acText": "搜索…",
+    "acEditable": true
+  },
+  "setText": {
+    "ret": true,
+    "ms": 81
+  },
+  "afterSetText": {
+    "editableCount": 1,
+    "editableClasses": [
+      "android.widget.AutoCompleteTextView"
+    ],
+    "acCount": 1,
+    "acText": "hello123",
+    "acEditable": true
+  },
+  "inputText": {
+    "ret": true,
+    "ms": 81
+  },
+  "afterInputText": {
+    "editableCount": 1,
+    "editableClasses": [
+      "android.widget.AutoCompleteTextView"
+    ],
+    "acCount": 1,
+    "acText": "hello123_world",
+    "acEditable": true
+  },
+  "uiObjectSetText": {
+    "ret": true,
+    "ms": 6
+  },
+  "afterUiObjectSetText": "via_node",
+  "fieldBounds": {
+    "cx": 384,
+    "cy": 96,
+    "left": 160,
+    "top": 60,
+    "right": 608,
+    "bottom": 132
+  },
+  "shellInputText": {
+    "ret": "undefined",
+    "ms": 297
+  },
+  "afterShellInputText": {
+    "editableCount": 1,
+    "editableClasses": [
+      "android.widget.EditText"
+    ],
+    "acCount": 0,
+    "acText": null,
+    "acEditable": null
+  },
+  "clearSetText": {
+    "ret": true
+  },
+  "afterClear": {
+    "editableCount": 1,
+    "editableClasses": [
+      "android.widget.EditText"
+    ],
+    "acCount": 0,
+    "acText": null,
+    "acEditable": null
+  },
+  "stateAfter": {
+    "pkg": "org.botjs.app",
+    "act": "com.android.documentsui.files.FilesActivity"
+  }
+}

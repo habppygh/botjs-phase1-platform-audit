@@ -1,0 +1,60 @@
+{
+  "test": "p1_09b_input_shell",
+  "time": "2026-12-27T03:00:57.873Z",
+  "stateBefore": {
+    "pkg": "com.android.documentsui",
+    "act": "com.android.documentsui.files.FilesActivity"
+  },
+  "editables0": [
+    {
+      "cls": "android.widget.AutoCompleteTextView",
+      "text": "via_node",
+      "focused": true,
+      "cx": 384,
+      "cy": 96
+    }
+  ],
+  "clickField": {
+    "ret": true,
+    "ms": 198
+  },
+  "editables1": [
+    {
+      "cls": "android.widget.EditText",
+      "text": "19637",
+      "focused": false,
+      "cx": 360,
+      "cy": 1135.5
+    }
+  ],
+  "shellInputText": {
+    "ret": "undefined",
+    "ms": 316
+  },
+  "editables2": [
+    {
+      "cls": "android.widget.EditText",
+      "text": "19637",
+      "focused": false,
+      "cx": 360,
+      "cy": 1135.5
+    }
+  ],
+  "stateAfterType": {
+    "pkg": "org.botjs.app",
+    "act": "com.android.documentsui.files.FilesActivity"
+  },
+  "clear": {
+    "ret": true,
+    "ms": 6
+  },
+  "editables3": [
+    {
+      "cls": "android.widget.EditText",
+      "text": "端口号",
+      "focused": false,
+      "cx": 360,
+      "cy": 1135.5
+    }
+  ]
+}
