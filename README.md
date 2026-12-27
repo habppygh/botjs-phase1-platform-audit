@@ -101,7 +101,8 @@ $env:BOTJS_MCP_TOKEN = '<Bot.js MCP 访问令牌>'
 ## 第二轮补测的如实记录（详见报告 §13）
 
 - **误写 Bot.js MCP 端口框并已复原**：在「文件」应用搜索框做输入测试时，点搜索框中心 `(384,96)` 命中了 Bot.js 的 **MCP 悬浮状态卡片**，跳到 Bot.js「MCP 服务设置」页并被脚本误写「服务端口」输入框；已用 adb 填回 `19637` 并退出。核验：`bot_mcp.xml` 里 `port=19637`、文件 mtime `2026-12-24 23:03:13` 未变；`bot_mcp_status.xml` 为 running / port 19637；MCP 全程正常。`p1_09b_input_shell.*` 与 `p1_09` 的 `shellInputText` 段属误操作，**不作为 PASS 证据**。
-- **MCP `ocr` 不可用**：两次调用超过 60 s 不返回；`image=screen` 立即报 `INVALID_ARGUMENTS: ui: 未知 op readScreenText`。调用期间设备曾停在「设置 → 数字助理应用」页（`ui_ocr_check.xml`），是否由 ocr 触发未能确认。
+- **MCP `ocr` 不可用**：两次调用超过 60 s 不返回；`image=screen` 立即报 `INVALID_ARGUMENTS: ui: 未知 op readScreenText`。
+- **`layout_inspector op=dump method=1` 有副作用**：报 `LAYOUT_FAILED`（语音交互服务未开启）后设备前台被切到「设置 → 数字助理应用」（复测确认是该调用触发；`ui_ocr_check.xml` 即该页面）。
 - **MediaProjection 授权**：第二轮 adb 点「立即开始」后 `screen source=system` 立即可用；授权是会话级的。
 - 均未安装第三方依赖；未改 Bot.js 任何设置项；未改 Phase 0 两个旧仓库。
 

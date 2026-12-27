@@ -551,7 +551,7 @@ if (r.code === 0) {
 | `ui_mediaproj_prompt.xml` | `MediaProjectionPermissionActivity` 弹窗（「要开始使用Bot.js录制或投射内容吗？」/ 取消 / 立即开始） |
 | `ui_documents.xml`、`ui_documents_search.xml`、`ui_documents_search2.xml`、`ui_documents_search3.xml` | 「文件」应用（DocumentsUI）界面与搜索框状态（搜索框 id `search_src_text`，editable=true） |
 | `ui_mcp_port_restored.xml`、`ui_mcp_port_after_back.xml`、`ui_documents_after_input.xml`、`ui_documents_again.xml` | 误点 Bot.js 悬浮卡片后进入的「MCP 服务设置」页，以及端口框填回 `19637`、连接状态「运行中」的界面快照（证明已复原） |
-| `ui_ocr_check.xml` | 调用 MCP `ocr` 期间设备停在 设置→数字助理应用（默认数字助理应用「无」；语音输入 Bot.js）的界面快照（仅记录现象） |
+| `ui_ocr_check.xml` | 设置 → 数字助理应用（默认数字助理应用「无」；语音输入 Bot.js）的界面快照——实际是 MCP `layout_inspector op=dump method=1` 报错后的副作用页面（复测确认，见 §13.7） |
 
 ### `p1/src/`（设备内置模块源码摘录，38 个文件约 551 KB）
 `accessibility.js.txt`、`ui_selector.js.txt`、`ui_object.js.txt`、`lazy_ui_object.js.txt`、`shell.js.txt`、`media_projection.js.txt`、`media.js.txt`、`root_automator.js.txt`、`floating_window.js.txt`、`settings.js.txt`、`engines.js.txt` 等（均来自 `/data/data/org.botjs.app/files/v8/built_in_modules`，只用于读签名/JSDoc，未修改）
@@ -709,7 +709,7 @@ MCP `accessibility` 通道（连接器/HTTP）也测了按键与点击：`op=pre
 | `layout_inspector` `op=windows` | count=5（含 systemui 状态栏等），返回各窗口 id/包名/类名/是否 active/focused | PASS |
 | `layout_inspector` `op=dump` `method=0` | OK：桌面 `nodeCount:16, truncated:true`（61 ms）；设置页 `maxNodes=50,maxDepth=6` → `nodeCount:7, truncated:true`（400 字摘要见日志） | PASS |
 | `layout_inspector` `op=find` `method=0` | `selector={text:'显示'}` → `count:1`，节点 `id:"title", fullId:"android:id/title", className:"android.widget.TextView", bounds [144,1016][224,1070] center (184,1043)` | PASS |
-| `layout_inspector` `op=dump` `method=1` | `LAYOUT_FAILED: … VoiceInteractionNotEnabledException: 语音交互服务未开启，请在系统设置中启用「数字助理」或「辅助应用」`（提示可 `assistant op=enable`） | FAIL（未开启） |
+| `layout_inspector` `op=dump` `method=1` | `LAYOUT_FAILED: … VoiceInteractionNotEnabledException: 语音交互服务未开启，请在系统设置中启用「数字助理」或「辅助应用」`（提示可 `assistant op=enable`）。**副作用**：报错后设备前台被切到 设置 → 数字助理应用（`com.android.settings/.Settings$ManageAssistActivity`）——后续单独复测：`home` 回桌面 → 只调 `layout_inspector dump method=1` → `mCurrentFocus` 变成 `Settings$ManageAssistActivity`，确认是该调用把设备带过去的 | FAIL（未开启；有跳设置页副作用） |
 | `layout_inspector` `op=dump` `method=2` | `LAYOUT_FAILED: … ShellHttpServiceNotEnabledException: shellHttp 服务未开启…`（提示可 `shell_http op=check/restart`） | FAIL（未开启） |
 | `layout_inspector` `op=wait` / `explain` | 未测 | NOT TESTED |
 | `images` `op=find_color`（文件） | `image=/storage/emulated/0/botjs/p1/out/shot_root_shell.png, color=#FFFFFF, threshold=10` → `found at (0, 0)`（1195 ms） | PASS |
@@ -735,7 +735,7 @@ MCP `accessibility` 通道（连接器/HTTP）也测了按键与点击：`op=pre
 | `ocr`（`image='screen'`） | `INVALID_ARGUMENTS: ui: 未知 op readScreenText (op: status/isEnabled/…)`（52 ms，宿主不支持） | FAIL |
 | `ocr`（`image=/storage/emulated/0/botjs/p1/out/shot_root_shell.png`） | 两次调用（默认 `timeoutMs` 与 `timeoutMs=3000`）**都超过 60 s 不返回**，客户端超时后放弃 | **FAIL（挂起，不可用）** |
 
-**OCR 现象补充**：调用 `ocr` 期间设备前台变成「设置 → 数字助理应用」（`p1/evidence/ui_ocr_check.xml`：默认数字助理应用「无」；语音输入：Bot.js）；是不是 `ocr` 调用触发的无法确认，只记录现象。当时界面截图（`p1_ocr_check.png` / `p1_ocr_check2.png`）未随仓库上传。之后设备已回桌面。
+**OCR 现象补充**：调用 `ocr` 期间看到设备前台是「设置 → 数字助理应用」（`p1/evidence/ui_ocr_check.xml`：默认数字助理应用「无」；语音输入：Bot.js）。后来单独复测确认这是 **`layout_inspector op=dump method=1` 失败后的副作用**（不是 ocr 触发的，见上表）。当时界面截图（`p1_ocr_check.png` / `p1_ocr_check2.png`）未随仓库上传。之后设备已回桌面。
 
 ### 13.8 第二轮仍未测 / 遗留
 
