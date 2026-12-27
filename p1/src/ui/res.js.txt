@@ -1,0 +1,175 @@
+var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, generator) {
+    function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
+    return new (P || (P = Promise))(function (resolve, reject) {
+        function fulfilled(value) { try { step(generator.next(value)); } catch (e) { reject(e); } }
+        function rejected(value) { try { step(generator["throw"](value)); } catch (e) { reject(e); } }
+        function step(result) { result.done ? resolve(result.value) : adopt(result.value).then(fulfilled, rejected); }
+        step((generator = generator.apply(thisArg, _arguments || [])).next());
+    });
+};
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.imageLoader = exports.loadAndroidResources = void 0;
+const path_1 = __importDefault(require("path"));
+const promises_1 = __importDefault(require("fs/promises"));
+const engines_1 = require("../engines");
+
+
+
+function loadAndroidResources() {
+    var _a, _b, _c;
+    return __awaiter(this, void 0, void 0, function* () {
+        const engine = (0, engines_1.myEngine)();
+        const projectConfig = engine.executionConfig.projectConfig;
+        if (!((_a = projectConfig === null || projectConfig === void 0 ? void 0 : projectConfig.androidResources) === null || _a === void 0 ? void 0 : _a.resDir)) {
+            throw new Error("Must set 'androidResources' field in project.json to enable android resources feature");
+        }
+        const dir = (_b = engine.executionConfig.projectDir) !== null && _b !== void 0 ? _b : process.cwd();
+        const resDir = path_1.default.resolve(path_1.default.join(dir, (_c = projectConfig === null || projectConfig === void 0 ? void 0 : projectConfig.androidResources) === null || _c === void 0 ? void 0 : _c.resDir));
+        const isRelease = $autojs.isReleaseMode;
+        if (isRelease) {
+            $autojs.androidContext.loadResources(path_1.default.join(resDir, "resources.ap_"));
+            return;
+        }
+
+        const aaptPackageName = $autojs.androidContext.getPackageName();
+
+        try {
+            const selfApk = $autojs.androidContext.getPackageManager()
+                .getApplicationInfo(aaptPackageName, 0)
+                .sourceDir;
+            const selfFile = new java.io.File(selfApk);
+            let versionCode = 1;
+            try {
+                versionCode = $autojs.androidContext.getPackageManager()
+                    .getPackageInfo(aaptPackageName, 0)
+                    .getLongVersionCode();
+            } catch (e) { }
+            const templateDir = new java.io.File($autojs.androidContext.getCacheDir(), "template");
+            if (!templateDir.exists()) templateDir.mkdirs();
+            const target = new java.io.File(templateDir, versionCode + ".apk");
+
+            if (selfFile.exists() && selfFile.length() > 0 &&
+                (!target.exists() || target.length() !== selfFile.length())) {
+                if (target.exists()) target["delete"]();
+
+                const inStream = new java.io.FileInputStream(selfFile);
+                const outStream = new java.io.FileOutputStream(target);
+                try {
+                    const buf = java.lang.reflect.Array.newInstance(java.lang.Byte.TYPE, 8192);
+                    let n;
+                    while ((n = inStream.read(buf)) > 0) {
+                        outStream.write(buf, 0, n);
+                    }
+                    outStream.flush();
+                } finally {
+                    try { inStream.close(); } catch (e) { }
+                    try { outStream.close(); } catch (e) { }
+                }
+            }
+        } catch (e) {
+        }
+
+        const buildDir = path_1.default.resolve(path_1.default.join(dir, "build"));
+        const resOutDir = path_1.default.resolve(path_1.default.join(buildDir, "res_generated"));
+        yield promises_1.default.mkdir(buildDir, { recursive: true });
+        yield promises_1.default.mkdir(resOutDir, { recursive: true });
+
+        const manifestSrc = path_1.default.resolve(path_1.default.join(dir, projectConfig.androidResources.manifest));
+        const manifest = yield ensureManifestPackage(manifestSrc, buildDir, aaptPackageName);
+
+        const aapt2 = $autojs.__internals.ui.getAapt2();
+        const result = yield aapt2.aapt2.invoke(aapt2, [resDir, manifest, resOutDir, aaptPackageName, ""], 'io');
+        result.throwOnError();
+
+        const resOutFile = path_1.default.join(resOutDir, "resources.ap_");
+        $autojs.androidContext.loadResources(resOutFile);
+    });
+}
+
+function ensureManifestPackage(src, buildDir, expectedPkg) {
+    return __awaiter(this, void 0, void 0, function* () {
+        const xml = yield promises_1.default.readFile(src, 'utf8');
+        const m = xml.match(/(<manifest\b[^>]*\bpackage\s*=\s*")([^"]*)(")/);
+        if (!m) {
+            throw new Error("No <manifest package=\"...\"> attribute found in " + src);
+        }
+        if (m[2] === expectedPkg) {
+            return src;
+        }
+        const rewritten = xml.replace(
+            /(<manifest\b[^>]*\bpackage\s*=\s*")([^"]*)(")/,
+            '$1' + expectedPkg + '$3'
+        );
+        const tmp = path_1.default.join(buildDir, '_AndroidManifest_auto.xml');
+        yield promises_1.default.writeFile(tmp, rewritten, 'utf8');
+        return tmp;
+    });
+}
+
+exports.loadAndroidResources = loadAndroidResources;
+class ImageLoaderImpl {
+    loadImageDrawable(view, uri) {
+        ImageLoaderImpl._checkUri(uri);
+        return new Promise((resolve, reject) => {
+            $autojs.__internals.ui.loadImageDrawable(view, uri, (drawable, error) => {
+                if (error) {
+                    reject(error);
+                }
+                else {
+                    resolve(drawable);
+                }
+            });
+        });
+    }
+    loadImageBitmap(view, uri) {
+        ImageLoaderImpl._checkUri(uri);
+        return new Promise((resolve, reject) => {
+            $autojs.__internals.ui.loadImageBitmap(view, uri, (bitmap, error) => {
+                if (error) {
+                    reject(error);
+                }
+                else {
+                    resolve(bitmap);
+                }
+            });
+        });
+    }
+    loadImageInto(imageView, uri) {
+        ImageLoaderImpl._checkUri(uri);
+        return new Promise((resolve, reject) => {
+            $autojs.__internals.ui.loadImageInto(imageView, uri, (error) => {
+                if (error) {
+                    reject(error);
+                }
+                else {
+                    resolve();
+                }
+            });
+        });
+    }
+    loadImageIntoBackground(view, uri) {
+        return __awaiter(this, void 0, void 0, function* () {
+            ImageLoaderImpl._checkUri(uri);
+            view.setBackground(yield this.loadImageDrawable(view, uri));
+        });
+    }
+    cancel(view) {
+        $autojs.__internals.ui.cancelImageRequest(view);
+    }
+    clearMemoryCache() {
+        $autojs.__internals.ui.clearMemoryCache();
+    }
+    clearDiskCache() {
+        $autojs.__internals.ui.clearDiskCache();
+    }
+    static _checkUri(uri) {
+        if (typeof (uri) !== 'string' || !uri) {
+            throw new Error('uri must be a non-empty string');
+        }
+    }
+}
+;
+exports.imageLoader = new ImageLoaderImpl();

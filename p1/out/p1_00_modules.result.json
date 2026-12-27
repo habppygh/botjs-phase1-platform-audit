@@ -1,0 +1,146 @@
+{
+  "test": "p1_00_dump_modules",
+  "time": "2026-12-27T01:09:35.176Z",
+  "dir": "/data/data/org.botjs.app/files/v8/built_in_modules",
+  "dst": "/storage/emulated/0/botjs/p1/src",
+  "count": 34,
+  "files": [
+    {
+      "name": "@autojs",
+      "dir": true
+    },
+    {
+      "name": "accessibility.js",
+      "size": 42450
+    },
+    {
+      "name": "app.js",
+      "size": 38517
+    },
+    {
+      "name": "clip_manager.js",
+      "size": 4226
+    },
+    {
+      "name": "color.js",
+      "size": 30973
+    },
+    {
+      "name": "convert.js",
+      "size": 0
+    },
+    {
+      "name": "datastore.js",
+      "size": 7629
+    },
+    {
+      "name": "device.js",
+      "size": 39110
+    },
+    {
+      "name": "dialogs.js",
+      "size": 25242
+    },
+    {
+      "name": "engines.js",
+      "size": 12838
+    },
+    {
+      "name": "floating_window.js",
+      "size": 20345
+    },
+    {
+      "name": "handler_thread.js",
+      "size": 865
+    },
+    {
+      "name": "image.js",
+      "size": 61286
+    },
+    {
+      "name": "java_utils.js",
+      "size": 2401
+    },
+    {
+      "name": "lang.js",
+      "size": 8887
+    },
+    {
+      "name": "lazy_ui_object.js",
+      "size": 14358
+    },
+    {
+      "name": "media.js",
+      "size": 17322
+    },
+    {
+      "name": "media_projection.js",
+      "size": 14744
+    },
+    {
+      "name": "node_modules",
+      "dir": true
+    },
+    {
+      "name": "notification.js",
+      "size": 11452
+    },
+    {
+      "name": "ocr.js",
+      "size": 8104
+    },
+    {
+      "name": "plugins.js",
+      "size": 5101
+    },
+    {
+      "name": "power_manager.js",
+      "size": 9827
+    },
+    {
+      "name": "rhino.js",
+      "size": 4547
+    },
+    {
+      "name": "root_automator.js",
+      "size": 23508
+    },
+    {
+      "name": "sensors.js",
+      "size": 5862
+    },
+    {
+      "name": "settings.js",
+      "size": 3185
+    },
+    {
+      "name": "shell.js",
+      "size": 23653
+    },
+    {
+      "name": "toast.js",
+      "size": 1854
+    },
+    {
+      "name": "ui",
+      "dir": true
+    },
+    {
+      "name": "ui_object.js",
+      "size": 5106
+    },
+    {
+      "name": "ui_selector.js",
+      "size": 15130
+    },
+    {
+      "name": "work_manager.js",
+      "size": 27311
+    },
+    {
+      "name": "zip.js",
+      "size": 10391
+    }
+  ],
+  "errors": []
+}

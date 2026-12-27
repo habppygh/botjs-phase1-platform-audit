@@ -1,0 +1,26 @@
+{
+  "test": "p1_07_mcp_image",
+  "time": "2026-12-27T01:24:03.383Z",
+  "file": "/storage/emulated/0/botjs/p1/out/mcp_shot.jpg",
+  "bytes": 110149,
+  "read_ms": 57,
+  "width": 720,
+  "height": 1280,
+  "centerPixel": {
+    "type": "Color",
+    "value": -921606
+  },
+  "findColor_ms": 4,
+  "findColor": {
+    "x": 0,
+    "y": 0
+  },
+  "detectsCenter": true,
+  "samples": [
+    -725256,
+    -1118731,
+    -1709833,
+    -921606,
+    -921606
+  ]
+}

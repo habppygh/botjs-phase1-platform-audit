@@ -1,0 +1,86 @@
+{
+  "test": "p1_05_shell",
+  "time": "2026-12-27T01:19:58.696Z",
+  "exports": {
+    "setDefaultShellOptions": "function len=1",
+    "getDefaultShellOptions": "function len=0",
+    "createShell": "function len=1",
+    "exec": "function len=2",
+    "checkAccess": "function len=1",
+    "isRootAvailable": "function len=0",
+    "Tap": "function len=2",
+    "Swipe": "function len=5",
+    "SendKey": "function len=1",
+    "InputText": "function len=1"
+  },
+  "defaultOptions": {
+    "root": false,
+    "adb": false,
+    "env": {
+      "PATH": "/product/bin:/apex/com.android.runtime/bin:/apex/com.android.art/bin:/system_ext/bin:/system/bin:/system/xbin:/odm/bin:/vendor/bin:/vendor/xbin:/data/user/0/org.botjs.app/files/termux/usr/bin:/data/app/~~grhHZGlcIL6DKAgN6cFMaQ==/org.botjs.app-oxMWFIesF4pTIpTcNk0PJA==/lib/arm64",
+      "ANDROID_BOOTLOGO": "1",
+      "ANDROID_ROOT": "/system",
+      "ANDROID_ASSETS": "/system/app",
+      "ANDROID_DATA": "/data",
+      "ANDROID_STORAGE": "/storage",
+      "ANDROID_ART_ROOT": "/apex/com.android.art",
+      "ANDROID_I18N_ROOT": "/apex/com.android.i18n",
+      "ANDROID_TZDATA_ROOT": "/apex/com.android.tzdata",
+      "EXTERNAL_STORAGE": "/sdcard",
+      "ASEC_MOUNTPOINT": "/mnt/asec",
+      "DOWNLOAD_CACHE": "/data/cache",
+      "BOOTCLASSPATH": "/apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/framework-graphics.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/apex/com.android.i18n/javalib/core-icu4j.jar:/apex/com.android.appsearch/javalib/framework-appsearch.jar:/apex/com.android.conscrypt/javalib/conscrypt.jar:/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar:/apex/com.android.media/javalib/updatable-media.jar:/apex/com.android.mediaprovider/javalib/framework-mediaprovider.jar:/apex/com.android.os.statsd/javalib/framework-statsd.jar:/apex/com.android.permission/javalib/framework-permission.jar:/apex/com.android.permission/javalib/framework-permission-s.jar:/apex/com.android.scheduling/javalib/framework-scheduling.jar:/apex/com.android.sdkext/javalib/framework-sdkextensions.jar:/apex/com.android.tethering/javalib/framework-connectivity.jar:/apex/com.android.tethering/javalib/framework-tethering.jar:/apex/com.android.wifi/javalib/framework-wifi.jar",
+      "DEX2OATBOOTCLASSPATH": "/apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/framework-graphics.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/apex/com.android.i18n/javalib/core-icu4j.jar",
+      "SYSTEMSERVERCLASSPATH": "/system/framework/services.jar:/system/framework/ethernet-service.jar:/apex/com.android.appsearch/javalib/service-appsearch.jar:/apex/com.android.media/javalib/service-media-s.jar:/apex/com.android.permission/javalib/service-permission.jar",
+      "ANDROID_SOCKET_zygote": "16",
+      "ANDROID_SOCKET_usap_pool_primary": "17",
+      "debug.proc.name": "org.botjs.app:script",
+      "NB_NAME": "",
+      "NB_STATUS": "",
+      "AUTOJS_NATIVE_LIBRARY_PATH": "/data/user/0/org.botjs.app/files/nodejs_native_libs",
+      "NODE_PATH": "/data/user/0/org.botjs.app/files/v8/built_in_modules:/data/user/0/org.botjs.app/files/v8/built_in_modules/node_modules",
+      "LD_LIBRARY_PATH": "/data/app/~~grhHZGlcIL6DKAgN6cFMaQ==/org.botjs.app-oxMWFIesF4pTIpTcNk0PJA==/lib/arm64",
+      "NPM_PREFIX": "/data/user/0/org.botjs.app/files/termux/usr/bin",
+      "PREFIX": "/data/user/0/org.botjs.app/files/termux/usr",
+      "HOME": "/data/user/0/org.botjs.app/files/termux/home",
+      "TMPDIR": "/data/user/0/org.botjs.app/files/termux/usr/tmp"
+    }
+  },
+  "checkAccess": {
+    "root": true,
+    "adb": false
+  },
+  "isRootAvailable": true,
+  "execDefault": {
+    "code": 0,
+    "stdout": "uid=10052(u0_a52) gid=10052(u0_a52) groups=10052(u0_a52),1077(external_storage),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),9997(everybody),20052(u0_a52_cache),50052(all_a52) context=u:r:untrusted_app:s0:c52,c256,c512,c768",
+    "stderr": ""
+  },
+  "screencapAsApp": {
+    "code": 1,
+    "stdout": "",
+    "stderr": ""
+  },
+  "screencapAsAppFile": {
+    "size": 0
+  },
+  "execRoot": {
+    "code": 0,
+    "stdout": "uid=0(root) gid=0(root) groups=0(root) context=u:r:su:s0",
+    "stderr": ""
+  },
+  "screencapAsRoot": {
+    "code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "screencapRootFile": {
+    "size": 68239,
+    "width": 720,
+    "height": 1280
+  },
+  "rootInputHelp": {
+    "code": 0,
+    "head": "Unknown command: --help"
+  }
+}

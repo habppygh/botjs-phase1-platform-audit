@@ -1,0 +1,456 @@
+{
+  "test": "p1_01_introspect",
+  "time": "2026-12-27T01:12:23.604Z",
+  "modules": {
+    "accessibility": {
+      "ok": true,
+      "keys": [
+        "accessibility",
+        "click",
+        "longClick",
+        "press",
+        "swipe",
+        "performGesture",
+        "performGestures",
+        "performGlobalAction",
+        "back",
+        "home",
+        "toggleRecents",
+        "openNotifications",
+        "openQuickSettings",
+        "togglePowerDialog",
+        "toggleSplitScreen",
+        "lockScreen",
+        "sendKeyCodeHeadsethook",
+        "triggerAccessibilityButton",
+        "triggerAccessibilityShortcut",
+        "showLauncherAllApps",
+        "takeScreenshot",
+        "currentPackage",
+        "currentActivity",
+        "select",
+        "clickText",
+        "inputText",
+        "setText",
+        "scrollForward",
+        "scrollBackward",
+        "nextEvent",
+        "nextEventOrNull",
+        "StrokeDescription"
+      ],
+      "exports": {
+        "accessibility": "object",
+        "click": "function(len=2)",
+        "longClick": "function(len=2)",
+        "press": "function(len=3)",
+        "swipe": "function(len=5)",
+        "performGesture": "function(len=2)",
+        "performGestures": "function(len=1)",
+        "performGlobalAction": "function(len=1)",
+        "back": "function(len=0)",
+        "home": "function(len=0)",
+        "toggleRecents": "function(len=0)",
+        "openNotifications": "function(len=0)",
+        "openQuickSettings": "function(len=0)",
+        "togglePowerDialog": "function(len=0)",
+        "toggleSplitScreen": "function(len=0)",
+        "lockScreen": "function(len=0)",
+        "sendKeyCodeHeadsethook": "function(len=0)",
+        "triggerAccessibilityButton": "function(len=0)",
+        "triggerAccessibilityShortcut": "function(len=0)",
+        "showLauncherAllApps": "function(len=0)",
+        "takeScreenshot": "function(len=0)",
+        "currentPackage": "function(len=0)",
+        "currentActivity": "function(len=0)",
+        "select": "function(len=1)",
+        "clickText": "function(len=1)",
+        "inputText": "function(len=1)",
+        "setText": "function(len=1)",
+        "scrollForward": "function(len=1)",
+        "scrollBackward": "function(len=1)",
+        "nextEvent": "function(len=1)",
+        "nextEventOrNull": "function(len=1)",
+        "StrokeDescription": "function(len=2) proto[toAndroidStrokeDescription]"
+      }
+    },
+    "ui_selector": {
+      "ok": true,
+      "keys": [
+        "TraversalOrder",
+        "NotFoundError",
+        "UiSelector"
+      ],
+      "exports": {
+        "TraversalOrder": "object",
+        "NotFoundError": "function(len=0)",
+        "UiSelector": "function(len=0) proto[where,from,atMost,atLeast,atLeastOne,timeout,maxRetries,retryInterval,all,firstOrNull,first,findFirst,findFirstOrNull,lastOrNull,last,findLast,findLastOrNull,takeAtOrNull,takeAt,findAt,findAtOrNull,find,iterator,withFindOptions]"
+      }
+    },
+    "ui_object": {
+      "ok": true,
+      "keys": [
+        "UiObject",
+        "Rect"
+      ],
+      "exports": {
+        "UiObject": "function(len=5) proto[recycle,refresh,tree]",
+        "Rect": "function(len=4) proto[width,height,centerX,centerY,sort]"
+      }
+    },
+    "lazy_ui_object": {
+      "ok": true,
+      "keys": [
+        "LazyUiObject"
+      ],
+      "exports": {
+        "LazyUiObject": "function(len=5) proto[children,childCount,className,packageName,text,desc,id,fullId,windowId,drawingOrder,boundsInScreen,availableExtraData,maxTextLength,clickable,checkable,checked,focusable,focused,visibleToUser,accessibilityFocused,selected,longClickable,enabled,isPassword,scrollable,editable,paneTitle,contentInvalid,contextClickable,isMultiLine]"
+      }
+    },
+    "shell": {
+      "ok": true,
+      "keys": [
+        "setDefaultShellOptions",
+        "getDefaultShellOptions",
+        "createShell",
+        "exec",
+        "checkAccess",
+        "isRootAvailable",
+        "Tap",
+        "Swipe",
+        "SendKey",
+        "InputText"
+      ],
+      "exports": {
+        "setDefaultShellOptions": "function(len=1)",
+        "getDefaultShellOptions": "function(len=0)",
+        "createShell": "function(len=1)",
+        "exec": "function(len=2)",
+        "checkAccess": "function(len=1)",
+        "isRootAvailable": "function(len=0)",
+        "Tap": "function(len=2)",
+        "Swipe": "function(len=5)",
+        "SendKey": "function(len=1)",
+        "InputText": "function(len=1)"
+      }
+    },
+    "media_projection": {
+      "ok": true,
+      "keys": [
+        "ScreenCaptureRequestError",
+        "ImageUnavailableError",
+        "Orientation",
+        "ScreenCapturer",
+        "requestScreenCapture"
+      ],
+      "exports": {
+        "ScreenCaptureRequestError": "function(len=1)",
+        "ImageUnavailableError": "function(len=1)",
+        "Orientation": "object",
+        "ScreenCapturer": "function(len=2) proto[latestImage,latestImageOrNull,nextImage,awaitForImageAvailable,stop,refreshVirtualDisplay,initVirtualDisplay,getVirtualDisplayConfig,getOrientationAwareMetrics]",
+        "requestScreenCapture": "function(len=2)"
+      }
+    },
+    "media": {
+      "ok": true,
+      "keys": [
+        "MediaPlayer",
+        "scanFile",
+        "playMusic"
+      ],
+      "exports": {
+        "MediaPlayer": "function(len=0) proto[play,duration,currentPosition,androidMediaPlayer,isPlaying,reset,setDataSource,setVolume,setLooping,prepare,prepareSync,seekTo,start,pause,stop,setScreenOnWhilePlaying,release,awaitForCompletion,onPrepared,onSeeked,resolveAll]",
+        "scanFile": "function(len=1)",
+        "playMusic": "function(len=3)"
+      }
+    },
+    "root_automator": {
+      "ok": true,
+      "keys": [
+        "createRootAutomator",
+        "createRootAutomator2"
+      ],
+      "exports": {
+        "createRootAutomator": "function(len=1)",
+        "createRootAutomator2": "function(len=1)"
+      }
+    },
+    "ui": {
+      "ok": true,
+      "keys": [
+        "MATCH_PARENT",
+        "WRAP_CONTENT",
+        "Activity",
+        "setMainActivity",
+        "activityLifecycle",
+        "startActivity",
+        "Widget",
+        "R",
+        "inflateXml",
+        "defaultThemeContext",
+        "__initializeWebView",
+        "isUiThread",
+        "loadAndroidResources",
+        "imageLoader"
+      ],
+      "exports": {
+        "MATCH_PARENT": "number(-1)",
+        "WRAP_CONTENT": "number(-2)",
+        "Activity": "function(len=0) proto[onCreate,layoutXml,layoutXmlFile,layoutId,initialStatusBar,onContentViewSet,_setContentView,contentView]",
+        "setMainActivity": "function(len=1)",
+        "activityLifecycle": "object",
+        "startActivity": "function(len=2)",
+        "Widget": "function(len=0) proto[view,created,initialAttributes,_rootViewCreated,rootViewCreated,_inflated,inflated,mounted,getAttribute,setAttribute,hasAttribute]",
+        "R": "object",
+        "inflateXml": "function(len=4)",
+        "defaultThemeContext": "function(len=0)",
+        "__initializeWebView": "function(len=1)",
+        "isUiThread": "function(len=0)",
+        "loadAndroidResources": "function(len=0)",
+        "imageLoader": "object"
+      }
+    },
+    "ui_activity": {
+      "ok": false,
+      "error": "Cannot find module 'ui_activity'\nRequire stack:\n- /storage/emulated/0/botjs/mcp/p1/scripts/p1_01_introspect.node.js"
+    },
+    "ui_layout": {
+      "ok": false,
+      "error": "Cannot find module 'ui_layout'\nRequire stack:\n- /storage/emulated/0/botjs/mcp/p1/scripts/p1_01_introspect.node.js"
+    },
+    "ui_view": {
+      "ok": false,
+      "error": "Cannot find module 'ui_view'\nRequire stack:\n- /storage/emulated/0/botjs/mcp/p1/scripts/p1_01_introspect.node.js"
+    },
+    "floating_window": {
+      "ok": true,
+      "keys": [
+        "FLAG_DIM_BEHIND",
+        "FLAG_NOT_FOCUSABLE",
+        "FLAG_NOT_TOUCHABLE",
+        "FLAG_KEEP_SCREEN_ON",
+        "FLAG_LAYOUT_IN_SCREEN",
+        "FLAG_LAYOUT_NO_LIMITS",
+        "FLAG_FULLSCREEN",
+        "FLAG_SECURE",
+        "FLAG_WATCH_OUTSIDE_TOUCH",
+        "createWindow",
+        "canDrawOverlays",
+        "manageDrawOverlays"
+      ],
+      "exports": {
+        "FLAG_DIM_BEHIND": "number(2)",
+        "FLAG_NOT_FOCUSABLE": "number(8)",
+        "FLAG_NOT_TOUCHABLE": "number(16)",
+        "FLAG_KEEP_SCREEN_ON": "number(128)",
+        "FLAG_LAYOUT_IN_SCREEN": "number(256)",
+        "FLAG_LAYOUT_NO_LIMITS": "number(512)",
+        "FLAG_FULLSCREEN": "number(1024)",
+        "FLAG_SECURE": "number(8192)",
+        "FLAG_WATCH_OUTSIDE_TOUCH": "number(262144)",
+        "createWindow": "function(len=1)",
+        "canDrawOverlays": "function(len=0)",
+        "manageDrawOverlays": "function(len=0)"
+      }
+    },
+    "engines": {
+      "ok": true,
+      "keys": [
+        "myEngine",
+        "execScriptFile",
+        "broadcast",
+        "getRunningEngines",
+        "stopAll"
+      ],
+      "exports": {
+        "myEngine": "function(len=0)",
+        "execScriptFile": "function(len=2)",
+        "broadcast": "function(len=1)",
+        "getRunningEngines": "function(len=0)",
+        "stopAll": "function(len=1)"
+      }
+    },
+    "lang": {
+      "ok": true,
+      "keys": [
+        "lazy",
+        "lazyProp",
+        "promise",
+        "delay",
+        "Deferred",
+        "TimeoutError"
+      ],
+      "exports": {
+        "lazy": "function(len=2)",
+        "lazyProp": "function(len=1)",
+        "promise": "function(len=1)",
+        "delay": "function(len=1)",
+        "Deferred": "function(len=0) proto[resolve,reject,finish,promise,value]",
+        "TimeoutError": "function(len=0)"
+      }
+    },
+    "device": {
+      "ok": true,
+      "keys": [
+        "OS",
+        "BrightnessMode",
+        "Device",
+        "device"
+      ],
+      "exports": {
+        "OS": "function(len=0)",
+        "BrightnessMode": "object",
+        "Device": "function(len=1) proto[contentResolver,product,serial,cpuApis,buildId,display,bootloader,hardware,fingerprint,imei,androidId,getVolume,setVolume,getVolumeRange,battery,screenWidth,getScreenSize,screenHeight,displayMetrics,_getDisplayMetrics,_getBatteryFromIntent,batteryPluggedTypes,_getBatteryPluggedFromIntent,macAddress,_getMacAddressByNetworkInterfaces,_getMacAddressByConnectionInfo,_onReceive,brightness,brightnessMode,activityManager]",
+        "device": "object"
+      }
+    },
+    "image": {
+      "ok": true,
+      "keys": [
+        "FeatureDetectMethod",
+        "FeatureMatcher",
+        "ImageFeatures",
+        "ImageFeaturesImpl",
+        "Image",
+        "readImageSync",
+        "readImage",
+        "loadImage",
+        "writeImage",
+        "writeImageSync",
+        "decodeImage",
+        "decodeImageSync",
+        "encodeImage",
+        "encodeImageSync",
+        "encodeImageToBuffer",
+        "encodeImageToBufferSync",
+        "decodeImageFromBuffer",
+        "decodeImageFromBufferSync",
+        "MAX_LEVEL_AUTO",
+        "findImage",
+        "findImageInRegion",
+        "findImageSync",
+        "findImageInRegionSync",
+        "findColorSync",
+        "findColor",
+        "detectsColor",
+        "findMultiColorsSync",
+        "findMultiColors",
+        "detectsMultiColors",
+        "matchFeatures",
+        "matchTemplate",
+        "matchTemplateSync"
+      ],
+      "exports": {
+        "FeatureDetectMethod": "object",
+        "FeatureMatcher": "object",
+        "ImageFeatures": "function(len=0)",
+        "ImageFeaturesImpl": "function(len=3) proto[recycle]",
+        "Image": "function(len=1) proto[mat,c4mat,width,height,pixel,clip,clipSync,resize,resizeSync,scale,scaleSync,rotate,rotateSync,grayscale,grayscaleSync,copy,copySync,toBitmap,detectAndComputeFeatures,recycle,convertToTargetColor]",
+        "readImageSync": "function(len=1)",
+        "readImage": "function(len=1)",
+        "loadImage": "function(len=1)",
+        "writeImage": "function(len=2)",
+        "writeImageSync": "function(len=2)",
+        "decodeImage": "function(len=1)",
+        "decodeImageSync": "function(len=1)",
+        "encodeImage": "function(len=1)",
+        "encodeImageSync": "function(len=1)",
+        "encodeImageToBuffer": "function(len=1)",
+        "encodeImageToBufferSync": "function(len=1)",
+        "decodeImageFromBuffer": "function(len=1)",
+        "decodeImageFromBufferSync": "function(len=1)",
+        "MAX_LEVEL_AUTO": "number(-1)",
+        "findImage": "function(len=2)",
+        "findImageInRegion": "function(len=7)",
+        "findImageSync": "function(len=2)",
+        "findImageInRegionSync": "function(len=7)",
+        "findColorSync": "function(len=3)",
+        "findColor": "function(len=3)",
+        "detectsColor": "function(len=5)",
+        "findMultiColorsSync": "function(len=2)",
+        "findMultiColors": "function(len=2)",
+        "detectsMultiColors": "function(len=5)",
+        "matchFeatures": "function(len=3)",
+        "matchTemplate": "function(len=3)",
+        "matchTemplateSync": "function(len=3)"
+      }
+    },
+    "color": {
+      "ok": true,
+      "keys": [
+        "Color",
+        "toColorInt",
+        "HSVColor",
+        "HSLColor"
+      ],
+      "exports": {
+        "Color": "function(len=1) proto[value,alpha,opacity,red,green,blue,withAlpha,withOpacity,withRed,withGreen,withBlue,isSimilarTo,equals]",
+        "toColorInt": "function(len=1)",
+        "HSVColor": "function(len=4) proto[withAlpha,withHue,withSaturation,withValue,toColor,_scaleAlpha,equals,toString]",
+        "HSLColor": "function(len=4) proto[withAlpha,withHue,withSaturation,withLightness,toColor,_scaleAlpha,equals,toString]"
+      }
+    },
+    "settings": {
+      "ok": true,
+      "keys": [
+        "stableMode",
+        "enableAccessibilityServiceByRoot",
+        "stopAllOnVolumeUp",
+        "noConsoleOnLaunch",
+        "foregroundService"
+      ],
+      "exports": {
+        "stableMode": "object",
+        "enableAccessibilityServiceByRoot": "object",
+        "stopAllOnVolumeUp": "object",
+        "noConsoleOnLaunch": "object",
+        "foregroundService": "object"
+      }
+    },
+    "storage": {
+      "ok": false,
+      "error": "Cannot find module 'storage'\nRequire stack:\n- /storage/emulated/0/botjs/mcp/p1/scripts/p1_01_introspect.node.js"
+    },
+    "screen": {
+      "ok": false,
+      "error": "Cannot find module 'screen'\nRequire stack:\n- /storage/emulated/0/botjs/mcp/p1/scripts/p1_01_introspect.node.js"
+    },
+    "legacy_camera": {
+      "ok": false,
+      "error": "Cannot find module 'legacy_camera'\nRequire stack:\n- /storage/emulated/0/botjs/mcp/p1/scripts/p1_01_introspect.node.js"
+    },
+    "android": {
+      "ok": false,
+      "error": "Cannot find module 'android'\nRequire stack:\n- /storage/emulated/0/botjs/mcp/p1/scripts/p1_01_introspect.node.js"
+    },
+    "rhino": {
+      "ok": true,
+      "keys": [
+        "install",
+        "Packages"
+      ],
+      "exports": {
+        "install": "function(len=0)",
+        "Packages": "object"
+      }
+    }
+  },
+  "errors": [],
+  "dir_ui": [
+    "activity.js",
+    "index.js",
+    "layout.js",
+    "res.js",
+    "util.js",
+    "view.js",
+    "web.js"
+  ],
+  "dir_@autojs": [
+    "opencv.js"
+  ],
+  "dir_node_modules": [
+    "@autojs",
+    "@types",
+    "axios",
+    "follow-redirects"
+  ]
+}

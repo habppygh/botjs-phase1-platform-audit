@@ -1,0 +1,159 @@
+{
+  "test": "p1_08_fs",
+  "time": "2026-12-27T01:24:33.231Z",
+  "dirname": "/storage/emulated/0/botjs/mcp/p1/scripts",
+  "filename": "/storage/emulated/0/botjs/mcp/p1/scripts/p1_08_fs.node.js",
+  "cwd": "/storage/emulated/0/botjs/mcp",
+  "argv": [
+    "node",
+    "/storage/emulated/0/botjs/mcp/p1/scripts/p1_08_fs.node.js"
+  ],
+  "execArgv": [
+    "--experimental-loader=/data/user/0/org.botjs.app/files/v8/autojs-esm-loader.mjs",
+    "--no-warnings",
+    "--trace-uncaught"
+  ],
+  "version": "v16.14.0",
+  "mainModuleIsThis": true,
+  "scriptDirAbs": "/storage/emulated/0/botjs/mcp/p1/scripts",
+  "req_helper_noext": {
+    "ok": true,
+    "v": {
+      "name": "helper.js",
+      "dir": "/storage/emulated/0/botjs/mcp/p1/scripts/lib",
+      "file": "/storage/emulated/0/botjs/mcp/p1/scripts/lib/helper.js",
+      "value": 42
+    }
+  },
+  "req_helper_ext": {
+    "ok": true,
+    "v": {
+      "name": "helper.js",
+      "dir": "/storage/emulated/0/botjs/mcp/p1/scripts/lib",
+      "file": "/storage/emulated/0/botjs/mcp/p1/scripts/lib/helper.js",
+      "value": 42
+    }
+  },
+  "req_helper_node_suffix": {
+    "ok": true,
+    "v": {
+      "name": "helper2.node.js",
+      "note": "ordinary module file with .node.js suffix",
+      "dir": "/storage/emulated/0/botjs/mcp/p1/scripts/lib"
+    }
+  },
+  "req_json": {
+    "ok": true,
+    "v": {
+      "name": "data.json",
+      "nums": [
+        1,
+        2,
+        3
+      ],
+      "nested": {
+        "ok": true
+      }
+    }
+  },
+  "req_deep_parent_relative": {
+    "ok": true,
+    "v": {
+      "name": "sub/deep.js",
+      "dir": "/storage/emulated/0/botjs/mcp/p1/scripts/lib/sub",
+      "file": "/storage/emulated/0/botjs/mcp/p1/scripts/lib/sub/deep.js",
+      "parentHelper": "helper.js",
+      "indexDirName": "indexdir/index.js"
+    }
+  },
+  "req_dir_index": {
+    "ok": true,
+    "v": {
+      "name": "indexdir/index.js",
+      "dir": "/storage/emulated/0/botjs/mcp/p1/scripts/lib/indexdir",
+      "via": "directory require -> index.js"
+    }
+  },
+  "req_abs_path": {
+    "ok": true,
+    "v": {
+      "name": "helper.js",
+      "dir": "/storage/emulated/0/botjs/mcp/p1/scripts/lib",
+      "file": "/storage/emulated/0/botjs/mcp/p1/scripts/lib/helper.js",
+      "value": 42
+    }
+  },
+  "fs_mkdirSync_recursive": {
+    "ok": true,
+    "v": true
+  },
+  "fs_writeFileSync": {
+    "ok": true,
+    "v": 6
+  },
+  "fs_appendFileSync": {
+    "ok": true,
+    "v": "line1\nline2"
+  },
+  "fs_readFileSync_buffer": {
+    "ok": true,
+    "v": {
+      "isBuffer": true,
+      "bytes": 11
+    }
+  },
+  "fs_exists_stat_isdir": {
+    "ok": true,
+    "v": {
+      "exists": true,
+      "isDir": true,
+      "isFile": true
+    }
+  },
+  "fs_readdirSync": {
+    "ok": true,
+    "v": [
+      "b"
+    ]
+  },
+  "fs_renameSync": {
+    "ok": true,
+    "v": true
+  },
+  "fs_copyFileSync": {
+    "ok": true,
+    "v": "line1\nline2"
+  },
+  "fs_unlinkSync": {
+    "ok": true,
+    "v": false
+  },
+  "fs_promises_type": {
+    "ok": true,
+    "v": "function"
+  },
+  "path_join": {
+    "ok": true,
+    "v": "/a/c/d.txt"
+  },
+  "path_resolve_rel": {
+    "ok": true,
+    "v": "/storage/emulated/0/botjs/mcp/rel/x.txt"
+  },
+  "path_dirname_basename_extname": {
+    "ok": true,
+    "v": [
+      "/storage/emulated/0/botjs/mcp/p1/scripts",
+      "p1_08_fs.node.js",
+      ".js"
+    ]
+  },
+  "path_sep": {
+    "ok": true,
+    "v": "/"
+  },
+  "req_missing_error": {
+    "ok": true,
+    "v": "MODULE_NOT_FOUND: Cannot find module './lib/not_exists'"
+  }
+}

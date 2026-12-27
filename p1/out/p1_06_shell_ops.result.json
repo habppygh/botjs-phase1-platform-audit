@@ -1,0 +1,107 @@
+{
+  "test": "p1_06_shell_ops",
+  "time": "2026-12-27T01:21:05.773Z",
+  "screencap": [
+    {
+      "i": 1,
+      "code": 0,
+      "ms": 454,
+      "bytes": 67890,
+      "w": 720,
+      "h": 1280
+    },
+    {
+      "i": 2,
+      "code": 0,
+      "ms": 449,
+      "bytes": 67890
+    },
+    {
+      "i": 3,
+      "code": 0,
+      "ms": 472,
+      "bytes": 67890
+    }
+  ],
+  "beforeTap": {
+    "act": "com.android.settings.homepage.SettingsHomepageActivity",
+    "n": 32
+  },
+  "tapTarget": {
+    "text": "显示",
+    "cx": 184,
+    "cy": 1043
+  },
+  "shellTap": {
+    "ms": 221
+  },
+  "afterShellTap": {
+    "act": "com.android.settings.SubSettings",
+    "has深色主题": true,
+    "texts": [
+      "显示",
+      "外观",
+      "深色主题",
+      "一律不自动开启",
+      "字体大小",
+      "默认",
+      "显示大小",
+      "默认"
+    ]
+  },
+  "shellTapNavigated": true,
+  "shellSendKey": {
+    "ms": 43
+  },
+  "afterSendKeyBack": {
+    "act": "com.android.settings.homepage.SettingsHomepageActivity"
+  },
+  "shellSendKeyRestored": true,
+  "shellSwipe": {
+    "ms": 575
+  },
+  "shellSwipeChanged": true,
+  "shellSwipeBefore": [
+    "所有应用",
+    "3-Color Picker",
+    "5.09 MB",
+    "3-Probe Debugger",
+    "5.23 MB",
+    "3-Shell Terminal",
+    "5.67 MB",
+    "次神：光之觉醒",
+    "493 MB",
+    "浏览器"
+  ],
+  "shellSwipeAfter": [
+    "所有应用",
+    "次神：光之觉醒",
+    "493 MB",
+    "浏览器",
+    "19.04 MB",
+    "慢图浏览",
+    "42.30 MB",
+    "每天数独",
+    "259 MB",
+    "设置"
+  ],
+  "rootAutomator": {
+    "created": true,
+    "keys": [
+      "slotIdMap",
+      "tracingId",
+      "onExit",
+      "shell",
+      "orientationAware"
+    ],
+    "tap60": "called",
+    "exit": "ok"
+  },
+  "serviceInfo": {
+    "eventTypes": -1
+  },
+  "final": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.homepage.SettingsHomepageActivity"
+  }
+}

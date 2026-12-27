@@ -1,0 +1,163 @@
+{
+  "test": "p1_03_click",
+  "time": "2026-12-27T01:14:40.308Z",
+  "steps": [],
+  "before": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.homepage.SettingsHomepageActivity",
+    "texts": [
+      "网络和互联网",
+      "移动网络、WLAN、热点",
+      "应用",
+      "最近使用的应用、默认应用",
+      "通知",
+      "通知历史记录、对话",
+      "存储",
+      "已使用 10% - 还剩 123 GB",
+      "虚拟身份管理",
+      "虚拟身份ID授权管理",
+      "声音",
+      "音量、振动、勿扰",
+      "显示",
+      "深色主题、字体大小、亮度"
+    ]
+  },
+  "find_ms": 50,
+  "found": {
+    "text": "显示",
+    "id": "title",
+    "desc": "",
+    "className": "android.widget.TextView",
+    "packageName": "com.android.settings",
+    "clickable": false,
+    "bounds": [
+      144,
+      1016,
+      224,
+      1070
+    ],
+    "cx": 184,
+    "cy": 1043
+  },
+  "click": {
+    "ret": true,
+    "ms": 218
+  },
+  "afterClick": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.SubSettings",
+    "texts": [
+      "显示",
+      "外观",
+      "深色主题",
+      "一律不自动开启",
+      "字体大小",
+      "默认",
+      "显示大小",
+      "默认",
+      "颜色",
+      "颜色"
+    ]
+  },
+  "clickNavigated": true,
+  "back": {
+    "ret": true
+  },
+  "afterBack": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.homepage.SettingsHomepageActivity",
+    "texts": [
+      "网络和互联网",
+      "移动网络、WLAN、热点",
+      "应用",
+      "最近使用的应用、默认应用",
+      "通知",
+      "通知历史记录、对话",
+      "存储",
+      "已使用 10% - 还剩 123 GB",
+      "虚拟身份管理",
+      "虚拟身份ID授权管理",
+      "声音",
+      "音量、振动、勿扰",
+      "显示",
+      "深色主题、字体大小、亮度"
+    ]
+  },
+  "backRestored": true,
+  "clickText": {
+    "ret": true,
+    "ms": 90
+  },
+  "afterClickText": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.SubSettings",
+    "texts": [
+      "显示",
+      "外观",
+      "深色主题",
+      "一律不自动开启",
+      "字体大小",
+      "默认",
+      "显示大小",
+      "默认",
+      "颜色",
+      "颜色"
+    ]
+  },
+  "clickTextNavigated": true,
+  "afterBack2": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.homepage.SettingsHomepageActivity",
+    "texts": [
+      "网络和互联网",
+      "移动网络、WLAN、热点",
+      "应用",
+      "最近使用的应用、默认应用",
+      "通知",
+      "通知历史记录、对话",
+      "存储",
+      "已使用 10% - 还剩 123 GB",
+      "虚拟身份管理",
+      "虚拟身份ID授权管理",
+      "声音",
+      "音量、振动、勿扰",
+      "显示",
+      "深色主题、字体大小、亮度"
+    ]
+  },
+  "clickableAncestor": {
+    "className": "android.widget.LinearLayout",
+    "id": "",
+    "clickable": true,
+    "up": 2
+  },
+  "uiObjectClick": {
+    "ret": true,
+    "ms": 6
+  },
+  "afterUiObjectClick": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.SubSettings",
+    "texts": [
+      "显示",
+      "外观",
+      "深色主题",
+      "一律不自动开启",
+      "字体大小",
+      "默认",
+      "显示大小",
+      "默认",
+      "颜色",
+      "颜色"
+    ]
+  },
+  "uiObjectClickNavigated": true,
+  "afterUiObjectClickBack": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.homepage.SettingsHomepageActivity"
+  },
+  "final": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.homepage.SettingsHomepageActivity"
+  }
+}

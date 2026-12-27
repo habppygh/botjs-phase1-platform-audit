@@ -1,0 +1,198 @@
+{
+  "test": "p1_04c_scroll_apps",
+  "time": "2026-12-27T01:16:16.231Z",
+  "page": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.Settings$ManageApplicationsActivity"
+  },
+  "t0": {
+    "count": 17,
+    "texts": [
+      "所有应用",
+      "3-Color Picker",
+      "5.09 MB",
+      "3-Probe Debugger",
+      "5.23 MB",
+      "3-Shell Terminal",
+      "5.67 MB",
+      "次神：光之觉醒",
+      "493 MB",
+      "浏览器",
+      "19.04 MB",
+      "慢图浏览",
+      "42.30 MB",
+      "每天数独",
+      "259 MB",
+      "设置",
+      "61.44 kB"
+    ]
+  },
+  "swipeUp": {
+    "ret": true
+  },
+  "t1": {
+    "count": 19,
+    "texts": [
+      "所有应用",
+      "浏览器",
+      "19.04 MB",
+      "慢图浏览",
+      "42.30 MB",
+      "每天数独",
+      "259 MB",
+      "设置",
+      "61.44 kB",
+      "图库",
+      "102 kB",
+      "文件",
+      "147 kB",
+      "相机",
+      "2.26 MB",
+      "虚拟身份管理",
+      "213 kB",
+      "应用分身",
+      "45.06 kB"
+    ]
+  },
+  "swipeUpDiff": {
+    "added": [
+      "图库",
+      "102 kB",
+      "文件",
+      "147 kB",
+      "相机",
+      "2.26 MB",
+      "虚拟身份管理",
+      "213 kB",
+      "应用分身",
+      "45.06 kB"
+    ],
+    "removed": [
+      "3-Color Picker",
+      "5.09 MB",
+      "3-Probe Debugger",
+      "5.23 MB",
+      "3-Shell Terminal",
+      "5.67 MB",
+      "次神：光之觉醒",
+      "493 MB"
+    ],
+    "changed": true
+  },
+  "swipeDown": {
+    "ret": true
+  },
+  "t2": {
+    "count": 17,
+    "texts": [
+      "所有应用",
+      "3-Color Picker",
+      "5.09 MB",
+      "3-Probe Debugger",
+      "5.23 MB",
+      "3-Shell Terminal",
+      "5.67 MB",
+      "次神：光之觉醒",
+      "493 MB",
+      "浏览器",
+      "19.04 MB",
+      "慢图浏览",
+      "42.30 MB",
+      "每天数独",
+      "259 MB",
+      "设置",
+      "61.44 kB"
+    ]
+  },
+  "swipeDownDiff": {
+    "added": [],
+    "removed": [],
+    "changed": false
+  },
+  "scrollForward": {
+    "ret": true
+  },
+  "t3": {
+    "count": 17,
+    "texts": [
+      "所有应用",
+      "每天数独",
+      "259 MB",
+      "设置",
+      "61.44 kB",
+      "图库",
+      "102 kB",
+      "文件",
+      "147 kB",
+      "相机",
+      "2.26 MB",
+      "虚拟身份管理",
+      "213 kB",
+      "应用分身",
+      "45.06 kB",
+      "游戏中心",
+      "37.46 MB"
+    ]
+  },
+  "scrollForwardDiff": {
+    "added": [
+      "图库",
+      "102 kB",
+      "文件",
+      "147 kB",
+      "相机",
+      "2.26 MB",
+      "虚拟身份管理",
+      "213 kB",
+      "应用分身",
+      "45.06 kB"
+    ],
+    "removed": [
+      "3-Color Picker",
+      "5.09 MB",
+      "3-Probe Debugger",
+      "5.23 MB",
+      "3-Shell Terminal",
+      "5.67 MB",
+      "次神：光之觉醒",
+      "493 MB",
+      "浏览器",
+      "19.04 MB"
+    ],
+    "changed": true
+  },
+  "scrollBackward": {
+    "ret": true
+  },
+  "t4": {
+    "count": 17,
+    "texts": [
+      "所有应用",
+      "3-Color Picker",
+      "5.09 MB",
+      "3-Probe Debugger",
+      "5.23 MB",
+      "3-Shell Terminal",
+      "5.67 MB",
+      "次神：光之觉醒",
+      "493 MB",
+      "浏览器",
+      "19.04 MB",
+      "慢图浏览",
+      "42.30 MB",
+      "每天数独",
+      "259 MB",
+      "设置",
+      "61.44 kB"
+    ]
+  },
+  "scrollBackwardDiff": {
+    "added": [],
+    "removed": [],
+    "changed": false
+  },
+  "final": {
+    "pkg": "com.android.settings",
+    "act": "com.android.settings.homepage.SettingsHomepageActivity"
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "module": "accessibility",
+    "title": "accessibility - 无障碍",
+    "url": "https://docs.botjs.org/nodejs/api/modules/accessibility.html",
+    "exec": "Node.js 只能通过 script_run_file 执行；inline 会报 StringScriptSource cannot be cast"
+  },
+  {
+    "module": "ui_selector",
+    "title": "ui_selector - 无障碍选择器",
+    "url": "https://docs.botjs.org/nodejs/api/modules/ui_selector.html",
+    "exec": "Node.js 只能通过 script_run_file 执行；inline 会报 StringScriptSource cannot be cast"
+  },
+  {
+    "module": "ui_object",
+    "title": "ui_object - 无障碍对象",
+    "url": "https://docs.botjs.org/nodejs/api/modules/ui_object.html",
+    "exec": "Node.js 只能通过 script_run_file 执行；inline 会报 StringScriptSource cannot be cast"
+  },
+  {
+    "module": "media_projection",
+    "title": "media_projection",
+    "url": "https://docs.botjs.org/nodejs/api/modules/media_projection.html",
+    "exec": "Node.js 只能通过 script_run_file 执行；inline 会报 StringScriptSource cannot be cast"
+  },
+  {
+    "module": "media",
+    "title": "media - 多媒体",
+    "url": "https://docs.botjs.org/nodejs/api/modules/media.html",
+    "exec": "Node.js 只能通过 script_run_file 执行；inline 会报 StringScriptSource cannot be cast"
+  },
+  {
+    "module": "shell",
+    "title": "shell - Shell命令",
+    "url": "https://docs.botjs.org/nodejs/api/modules/shell.html",
+    "exec": "Node.js 只能通过 script_run_file 执行；inline 会报 StringScriptSource cannot be cast"
+  },
+  {
+    "module": "root_automator",
+    "title": "DOCS_NOT_FOUND: 没有找到模块: root_automator (先调 api_docs op=index；或打开 https://docs.botjs.org/nodejs/，或用 web_search site:docs.botjs.org/nodejs <API 名称>)"
+  },
+  {
+    "module": "engines",
+    "title": "engines - 脚本引擎",
+    "url": "https://docs.botjs.org/nodejs/api/modules/engines.html",
+    "exec": "Node.js 只能通过 script_run_file 执行；inline 会报 StringScriptSource cannot be cast"
+  },
+  {
+    "module": "device",
+    "title": "device - 设备",
+    "url": "https://docs.botjs.org/nodejs/api/modules/device.html",
+    "exec": "Node.js 只能通过 script_run_file 执行；inline 会报 StringScriptSource cannot be cast"
+  },
+  {
+    "module": "image",
+    "title": "image - 图片处理",
+    "url": "https://docs.botjs.org/nodejs/api/modules/image.html",
+    "exec": "Node.js 只能通过 script_run_file 执行；inline 会报 StringScriptSource cannot be cast"
+  },
+  {
+    "module": "color",
+    "title": "color - 颜色",
+    "url": "https://docs.botjs.org/nodejs/api/modules/color.html",
+    "exec": "Node.js 只能通过 script_run_file 执行；inline 会报 StringScriptSource cannot be cast"
+  }
+]
